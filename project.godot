@@ -1,0 +1,55 @@
+; Engine configuration file.
+; Son Vapur — Bosphorus Atlas
+; Godot 4.7.2 stable
+
+config_version=5
+
+[application]
+
+config/name="Son Vapur — Bosphorus Atlas"
+config/description="Boğaz'da geçen, beş fener ve beş hatıradan oluşan anlatı keşfi."
+config/version="1.0"
+run/main_scene="res://main.tscn"
+run/max_fps=60
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/images/icon.png"
+boot_splash/show_image=true
+boot_splash/image="res://assets/images/icon.png"
+boot_splash/fullsize=false
+boot_splash/use_filter=true
+boot_splash/bg_color=Color(0.027451, 0.07451, 0.129412, 1)
+boot_splash/minimum_display_time=700
+
+[autoload]
+
+GameState="*res://scripts/game_state.gd"
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1440
+window/size/window_height_override=900
+window/size/resizable=true
+window/size/min_width=1280
+window/size/min_height=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
+
+[audio]
+
+driver/mix_rate=44100
+driver/output_latency=25
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=3
+environment/defaults/default_clear_color=Color(0.027451, 0.07451, 0.129412, 1)
