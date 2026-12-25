@@ -4,6 +4,8 @@
 > **Godot 4.7.2** ile geliştirilmiş, İstanbul'da geçen, tek oyunculu, Türkçe, hikâye odaklı bir anlatı keşif oyunu.  
 > Önceki **Bosphorus Atlas** kabartma haritasının evrenine kurulmuş, özgün müzik ve seslerle tamamlanmış bağımsız bir oyun.
 
+**[⬇ Windows için indir](https://github.com/ktahayasin317/son-vapur/releases/latest/download/SonVapur-Windows.zip)** (54 MB, ZIP) · [Tüm sürümler](https://github.com/ktahayasin317/son-vapur/releases)
+
 ![Son Vapur oyun sunumu](docs/screens/00_presentation.jpg)
 
 ---
